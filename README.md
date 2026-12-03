@@ -7,7 +7,7 @@ An interactive Streamlit app that shows how AI models have grown from 1950 to to
 **Part of a three-app series**, all with the same look and layout:
 [AI Model Evolution Explorer](https://ai-model-explorer.streamlit.app/) ·
 [AI History Research Assistant](https://ai-history-rag.streamlit.app/) (RAG) ·
-[Travel Agent Lab](https://ai-travel-agent.streamlit.app/) (multi-agent)
+[Travel Agent Lab](https://ai-travel-agent-lab.streamlit.app/) (multi-agent)
 
 ## Screenshots
 
